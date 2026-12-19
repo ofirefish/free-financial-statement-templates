@@ -1,0 +1,25 @@
+Section,Line Item,Prior Period,Current Period
+Revenue,Product Sales,0,0
+Revenue,Service Revenue,0,0
+Revenue,Other Operating Revenue,0,0
+Revenue,Total Revenue,,
+Cost of Goods Sold (COGS),Materials & Merchandise,0,0
+Cost of Goods Sold (COGS),Direct Labor,0,0
+Cost of Goods Sold (COGS),Other Direct Costs,0,0
+Cost of Goods Sold (COGS),Total Cost of Goods Sold,,
+Cost of Goods Sold (COGS),Gross Profit,,
+Operating Expenses,"Salaries, Wages & Benefits",0,0
+Operating Expenses,Rent & Occupancy,0,0
+Operating Expenses,Marketing & Advertising,0,0
+Operating Expenses,Depreciation & Amortization,0,0
+Operating Expenses,"Utilities, Insurance & Software",0,0
+Operating Expenses,Professional Fees & Other Operating Expenses,0,0
+Operating Expenses,Total Operating Expenses,,
+Operating Expenses,Operating Income (EBIT),,
+Other Income & Expenses,Interest Income,0,0
+Other Income & Expenses,Other Income,0,0
+Other Income & Expenses,Interest Expense,0,0
+Other Income & Expenses,Other Expenses,0,0
+Other Income & Expenses,Pre-Tax Income (EBT),,
+Other Income & Expenses,Income Tax Expense,0,0
+Other Income & Expenses,Net Income,,

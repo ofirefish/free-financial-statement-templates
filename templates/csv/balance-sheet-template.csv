@@ -1,0 +1,33 @@
+Section,Line Item,Prior Period,Current Period
+Current Assets,Cash and Cash Equivalents,0,0
+Current Assets,"Accounts Receivable, Net",0,0
+Current Assets,Inventory,0,0
+Current Assets,Prepaid Expenses & Other Current Assets,0,0
+Current Assets,Total Current Assets,,
+Non-Current Assets,"Property, Plant & Equipment, at Cost",0,0
+Non-Current Assets,Less: Accumulated Depreciation (enter as negative),0,0
+Non-Current Assets,"Intangible Assets, Net",0,0
+Non-Current Assets,Other Non-Current Assets,0,0
+Non-Current Assets,Total Non-Current Assets,,
+Totals,Total Assets,,
+Current Liabilities,Accounts Payable,0,0
+Current Liabilities,Accrued Expenses,0,0
+Current Liabilities,Deferred Revenue,0,0
+Current Liabilities,Current Portion of Long-Term Debt,0,0
+Current Liabilities,Other Current Liabilities,0,0
+Current Liabilities,Total Current Liabilities,,
+Non-Current Liabilities,Long-Term Debt,0,0
+Non-Current Liabilities,Other Non-Current Liabilities,0,0
+Non-Current Liabilities,Total Non-Current Liabilities,,
+Totals,Total Liabilities,,
+Stockholders' Equity,Common Stock & Additional Paid-In Capital,0,0
+Stockholders' Equity,Retained Earnings,0,0
+Stockholders' Equity,Other Equity (Treasury Stock as negative),0,0
+Stockholders' Equity,Total Stockholders' Equity,,
+Totals,Total Liabilities & Equity,,
+Checks,Balance Check (Total Assets - Total Liabilities & Equity),,
+Checks,Balance Check Status,,
+Checks,Retained Earnings Rollforward Check (Current Period),,
+Checks,Expected Ending Retained Earnings = Prior RE + Current Net Income + Dividends / Distributions,,
+Checks,Difference vs. Reported Current Retained Earnings,,
+Checks,Rollforward Status,,

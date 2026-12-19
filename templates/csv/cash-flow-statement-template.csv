@@ -1,0 +1,25 @@
+Section,Line Item,Prior Period,Current Period
+Cash Flows from Operating Activities,Net Income,,
+Cash Flows from Operating Activities,Depreciation & Amortization (non-cash add-back),,
+Cash Flows from Operating Activities - Working Capital Changes,(Increase) / Decrease in Accounts Receivable,0,
+Cash Flows from Operating Activities - Working Capital Changes,(Increase) / Decrease in Inventory,0,
+Cash Flows from Operating Activities - Working Capital Changes,(Increase) / Decrease in Prepaid Expenses & Other Current Assets,0,
+Cash Flows from Operating Activities - Working Capital Changes,Increase / (Decrease) in Accounts Payable,0,
+Cash Flows from Operating Activities - Working Capital Changes,"Increase / (Decrease) in Accrued, Deferred & Other Current Liabilities",0,
+Cash Flows from Operating Activities - Working Capital Changes,"Other Operating Adjustments (e.g., gains/losses)",0,0
+Cash Flows from Operating Activities - Working Capital Changes,Net Cash Provided by (Used in) Operating Activities,,
+Cash Flows from Investing Activities,"Capital Expenditures (purchases of PP&E, enter as negative)",0,0
+Cash Flows from Investing Activities,Proceeds from Sale of Assets,0,0
+Cash Flows from Investing Activities,Other Investing Cash Flows,0,0
+Cash Flows from Investing Activities,Net Cash Provided by (Used in) Investing Activities,,
+Cash Flows from Financing Activities,Proceeds from Issuance of Debt / Borrowings,0,0
+Cash Flows from Financing Activities,Repayment of Debt Principal (enter as negative),0,0
+Cash Flows from Financing Activities,Dividends / Owner Distributions (enter as negative),0,0
+Cash Flows from Financing Activities,Proceeds from Issuance of Stock (net of repurchases),0,0
+Cash Flows from Financing Activities,Other Financing Cash Flows,0,0
+Cash Flows from Financing Activities,Net Cash Provided by (Used in) Financing Activities,,
+Cash Reconciliation,Net Increase / (Decrease) in Cash,,
+Cash Reconciliation,"Cash and Cash Equivalents, Beginning of Period",0,
+Cash Reconciliation,"Cash and Cash Equivalents, End of Period",,
+Checks,Cash Tie-Out Difference (Ending Cash - Balance Sheet Cash),,
+Checks,Cash Tie-Out Check,,
